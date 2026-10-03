@@ -6,7 +6,9 @@
 
 ### 1. iRobot Roomba 694
 <p align="center">
-  <img src="image_agent_tag_2742795065647342841" alt="iRobot Roomba 694" width="400"/>
+  
+<img width="569" height="569" alt="roomba" src="https://github.com/user-attachments/assets/17c908e9-ce56-4c3a-a41e-f21b018de07c" />
+
 </p>
 
 **Description:**  
@@ -19,7 +21,9 @@ Autonomous vacuum cleaner that navigates hard floors using differential drive wh
 
 ### 2. Ecovacs Deebot X2 Omni
 <p align="center">
-  <img src="image_agent_tag_2742795065647344186" alt="Ecovacs Deebot X2 Omni" width="400"/>
+  
+<img width="547" height="365" alt="deebot" src="https://github.com/user-attachments/assets/93c8bcd8-7fba-4a56-9216-37ab45f018b5" />
+
 </p>
 
 **Description:**  
@@ -32,7 +36,9 @@ Hybrid floor cleaning system that combines high-power suction with dual rotating
 
 ### 3. DIY Arduino Floor Cleaner
 <p align="center">
-  <img src="image_agent_tag_2742795065647343758" alt="DIY Arduino Floor Cleaner Prototype" width="400"/>
+  
+<img width="1600" height="1200" alt="arduino" src="https://github.com/user-attachments/assets/e65bd15e-c1dd-474f-a6ac-63a8d772b26e" />
+
 </p>
 
 **Description:**  
@@ -45,7 +51,9 @@ Open-source prototype utilizing an Arduino microcontroller, L298N motor driver, 
 
 ### 4. Gausium Scrubber 50 Pro
 <p align="center">
-  <img src="image_agent_tag_2742795065647345103" alt="Gausium Scrubber 50 Pro" width="400"/>
+  
+<img width="1500" height="2016" alt="scrubber" src="https://github.com/user-attachments/assets/4b960434-7a5a-4c1a-83b4-784e91ade7d5" />
+
 </p>
 
 **Description:**  
@@ -58,7 +66,9 @@ Heavy-duty commercial robot designed for large indoor facilities, employing 3D L
 
 ### 5. Pudu CC1 Cleaning Robot
 <p align="center">
-  <img src="image_agent_tag_2742795065647341924" alt="Pudu CC1 Cleaning Robot" width="400"/>
+ 
+<img width="980" height="936" alt="pudu" src="https://github.com/user-attachments/assets/3e8a30a8-9918-459b-935e-ae0c752b9ac0" />
+
 </p>
 
 **Description:**  
@@ -73,7 +83,9 @@ Multi-functional commercial floor cleaner integrating sweeping, vacuuming, scrub
 
 ### 1. Automatic Water Spraying Mechanism
 <p align="center">
-  <img src="image_agent_tag_2742795065647341924" alt="Automatic Water Spraying System" width="400"/>
+  
+<img width="660" height="370" alt="spray" src="https://github.com/user-attachments/assets/429231bc-2c4d-4563-9953-b28c253fbbbf" />
+
 </p>
 
 **Description:**  
@@ -83,7 +95,9 @@ Local markets and commercial floor scrubbers feature automated fluid dispensers 
 
 ### 2. Counter-Rotating Scrub Brushes
 <p align="center">
-  <img src="image_agent_tag_2742795065647345103" alt="Counter-Rotating Scrub Brushes" width="400"/>
+  
+<img width="1000" height="1000" alt="scrub" src="https://github.com/user-attachments/assets/3ecad96a-f344-430a-87d2-e05015957be1" />
+
 </p>
 
 **Description:**  
@@ -93,7 +107,9 @@ High-performance lab and industrial floor cleaning equipment employ dual counter
 
 ### 3. Integrated Squeegee and Vacuum System
 <p align="center">
-  <img src="image_agent_tag_2742795065647345103" alt="Squeegee and Vacuum Extraction Unit" width="400"/>
+ 
+<img width="894" height="877" alt="vaccuum" src="https://github.com/user-attachments/assets/e47fe88a-1e3b-4568-906e-7408c6f33651" />
+
 </p>
 
 **Description:**  
@@ -103,7 +119,9 @@ Commercial floor scrubbers on online marketplaces incorporate a rear curved rubb
 
 ### 4. Compact Battery-Powered DC Drive
 <p align="center">
-  <img src="image_agent_tag_2742795065647343758" alt="Compact Battery-Powered DC Drive System" width="400"/>
+  
+<img width="1600" height="1600" alt="dc motor" src="https://github.com/user-attachments/assets/a6104547-147b-4828-a48a-3f58994576d4" />
+
 </p>
 
 **Description:**  
@@ -113,7 +131,9 @@ Modern portable cleaning machines observed in college engineering labs utilize 1
 
 ### 5. Self-Cleaning Roller Mop Module
 <p align="center">
-  <img src="image_agent_tag_2742795065647344186" alt="Self-Cleaning Roller Mop Module" width="400"/>
+  
+<img width="1200" height="1500" alt="rop module" src="https://github.com/user-attachments/assets/4aefaeb3-7115-4731-9928-7bc884a66cd0" />
+
 </p>
 
 **Description:**  
